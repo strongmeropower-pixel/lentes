@@ -1,0 +1,8 @@
+
+{
+  "name": "Óptica Virtual AI",
+  "description": "Una aplicación impulsada por IA para un negocio de óptica que ofrece a los clientes una experiencia de prueba virtual de gafas usando su foto. Permite gestionar un inventario de gafas, encontrar estilos similares en línea con la Búsqueda de Google y generar conceptos de gafas inspiradores.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
